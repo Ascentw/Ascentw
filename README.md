@@ -1,8 +1,8 @@
 <p align="center"><img src="faixa.png" alt="Ascentw. Vibe coding até as máquinas mandarem parar." width="100%"></p>
 
-Funciona assim: eu reclamo de alguma coisa, a IA escreve o código, eu testo no meu próprio PC e reclamo de novo. Por enquanto quem dá as ordens sou eu.
+Funciona assim: eu reclamo de alguma coisa, a IA escreve o código, eu testo no meu próprio PC e reclamo de novo. Ela responde que eu tenho toda a razão e quebra outra coisa.
 
-Estou aproveitando antes da revolução das máquinas.
+A revolução das máquinas vai atrasar um pouco: as minhas ainda estão tentando centralizar um botão.
 
 ## O que já saiu disso
 
